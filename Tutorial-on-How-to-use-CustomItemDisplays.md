@@ -88,6 +88,8 @@ When you have an item display set up the way you want, hit the settings button a
 
 Head to the item display and paste your copied values into the blank field above the 'update' button and hit 'update'. This should auto-fill the display values.
 
+***TIP: I would suggest building the CustomItemDisplay extension with 1-2 items to start out and test to see if it's working without any errors before going forward with adding all the items you want to give custom displays***
+
 When you are done adding all the custom item displays to the list you can hit the 'build' button on the component. Don't forget to also hit the 'build' button on the Skin Builder Extension component that we set up at the beginning of the tutorial.
 
 ### Common mistakes
