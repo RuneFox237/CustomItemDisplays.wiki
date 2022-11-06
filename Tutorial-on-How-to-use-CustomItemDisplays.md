@@ -33,6 +33,7 @@ Check the Console for Errors, if you hit clear and the only errors that show up 
 
 * Errors that state "Could not load signature of ___ due to: Could not load file or assembly ____"
 * Errors that state "Unloading broken assembly ___, this assembly can cause crashes at runtime"
+
 These errors are from KEB's skinbuilder and do not cause any issues. In my testing there has usually been around 5 of them.
 
 ### Setting up SkinBuilderExtension
